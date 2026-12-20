@@ -1,5 +1,5 @@
 {
-  "originHash" : "b528f25aa44a347d61d36ff83f765bb7a7d76b8ca292d952b02acbb587791bb1",
+  "originHash" : "29f9d7d0915cf9ca17f4e84b71b7cd3351cb3c82678542697cabca8230b49e0b",
   "pins" : [
     {
       "identity" : "arguments",
@@ -7,7 +7,7 @@
       "location" : "https://github.com/swift-lco/Arguments.git",
       "state" : {
         "branch" : "master",
-        "revision" : "bb9985bc8225bc5300997ce6378d16ad37f92989"
+        "revision" : "2bda081993ca8d248718908ccc832e074a10232d"
       }
     },
     {
@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-lco/Atomos.git",
       "state" : {
         "branch" : "master",
-        "revision" : "5ffdb160c4913e02214020eb75ac620900cf2914"
+        "revision" : "857fa1b7d1975fe17d52e21c154f92ba5e696be3"
       }
     },
     {
@@ -25,16 +25,7 @@
       "location" : "https://github.com/swift-lco/Primitives.git",
       "state" : {
         "branch" : "master",
-        "revision" : "7f1da40806dd20e07be0635bf7a2bff461e54b2a"
-      }
-    },
-    {
-      "identity" : "testing",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-tooling/Testing.git",
-      "state" : {
-        "branch" : "master",
-        "revision" : "105eecb68c3db99119dff3afeb846b7923abbc85"
+        "revision" : "f0671780973467b9640bafacbba6aea3d8bc7dfa"
       }
     }
   ],
